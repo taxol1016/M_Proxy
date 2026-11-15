@@ -5,9 +5,6 @@ DOMAIN-SUFFIX, sees.com
 DOMAIN-SUFFIX, ielts-simon.study
 DOMAIN-SUFFIX, addrs.xyz
 
-# meta
-DOMAIN-SUFFIX, muse.ai
-
 # schwab（含 tdameritrade / thinkorswim 等旗下平台）
 DOMAIN-SUFFIX, schwab.com
 DOMAIN-SUFFIX, schwabcdn.com
@@ -50,6 +47,3 @@ DOMAIN-SUFFIX, bim360.com
 DOMAIN-SUFFIX, tinkercad.com
 DOMAIN-SUFFIX, sketchbook.com
 DOMAIN-SUFFIX, instructables.com
-
-# 说明：Fusion/登录还依赖 cloudfront.net、s3.amazonaws.com、pubnub、pndsn 等公共
-# CDN 与推送服务，这些域被大量无关站点共用，不放入本规则，避免误分流。
