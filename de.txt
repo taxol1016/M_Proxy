@@ -1,3 +1,6 @@
+# 全部 .de 顶级域名（DOMAIN-WILDCARD 的 * 可跨点，匹配任意层级的 .de 主机名）
+DOMAIN-WILDCARD, *.de
+
 # 德语学习网站
 DOMAIN-SUFFIX, dw.com
 DOMAIN-SUFFIX, tagesschau.de
