@@ -1,6 +1,29 @@
 # 全部 .de 顶级域名（DOMAIN-WILDCARD 的 * 可跨点，匹配任意层级的 .de 主机名）
 DOMAIN-WILDCARD, *.de
 
+# 卡塞尔文献展（documenta）
+# 主办方主站 documenta und Museum Fridericianum gGmbH，含第 16 届（2027）及 shop./ticket. 等子域
+DOMAIN-SUFFIX, documenta.de
+# 文献展档案（documenta archiv，与卡塞尔市共建）
+DOMAIN-SUFFIX, documenta-archiv.de
+# documenta Institut（文献展研究机构）
+DOMAIN-SUFFIX, documenta-institut.de
+# documenta Stiftung（现重定向到 documenta.de）
+DOMAIN-SUFFIX, documenta-stiftung.de
+# 第 15 届（2022）
+DOMAIN-SUFFIX, documenta-fifteen.de
+# 第 14 届（2017）
+DOMAIN-SUFFIX, documenta14.de
+# 第 13 届（2012）官方站为 d13.documenta.de，已由 documenta.de 覆盖
+# 第 12 届（2007）历史存档站（根路径已 404，域名仍在解析）
+DOMAIN-SUFFIX, documenta12.de
+# 第 11 届（2002）
+DOMAIN-SUFFIX, documenta11.de
+# 第 10 届 documenta X（1997）
+DOMAIN-SUFFIX, documenta10.de
+# 弗里德里希阿鲁门博物馆（documenta 主展场，非 .de 域名须单列）
+DOMAIN-SUFFIX, fridericianum.org
+
 # 德语学习网站
 DOMAIN-SUFFIX, dw.com
 DOMAIN-SUFFIX, tagesschau.de
@@ -33,3 +56,6 @@ DOMAIN-SUFFIX, deribit.com
 
 # Base（Coinbase 旗下 L2，如不需要可删除）
 DOMAIN-SUFFIX, base.org
+
+# 卡塞尔文献展
+DOMAIN-SUFFIX, documentasixteen.com
