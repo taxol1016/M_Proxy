@@ -6,3 +6,4 @@ DOMAIN-SUFFIX, api-flowercloud.com
 DOMAIN-SUFFIX, neea.edu.cn
 DOMAIN-SUFFIX, megacheck.net
 DOMAIN-SUFFIX, megacheck.vip
+DOMAIN-SUFFIX, jstor.org
